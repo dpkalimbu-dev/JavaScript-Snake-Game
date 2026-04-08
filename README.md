@@ -2,7 +2,7 @@
 
 A classic retro Snake game built using Vanilla JavaScript and HTML5 Canvas. The game features smooth movement, randomized food generation, and collision detection.
 
-🔗 Live Demo [(https://dpkalimbu-dev.github.io/JavaScript-Snake-Game/)]
+🔗 [[Live Demo](https://dpkalimbu-dev.github.io/JavaScript-Snake-Game/)]
 
 #🚀 Features:
 
